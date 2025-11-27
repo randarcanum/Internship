@@ -2,16 +2,6 @@
 
 A simple Java application that reads words from a file, identifies anagrams, and groups them together in the output.
 
-## Project Structure
-
-* project/
-	+-- src/
-		+-- AnagramSorter.java
-		+-- Word.java
-    +-- res/
-		+-- sample.txt
-	+-- bin/
-
 ## Prerequisites
 
 -   Java JDK 8 or higher\
