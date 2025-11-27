@@ -1,0 +1,5 @@
+# Ignore java files
+*.class
+
+# Ignore vscode settings
+.vscode/settings.json
